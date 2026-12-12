@@ -88,7 +88,7 @@ export const LegalDisclaimer: React.FC<LegalDisclaimerProps> = ({ isOpen, onClos
 
           <div className="mt-4 space-y-3 text-sm text-slate-700 leading-relaxed">
             <p>
-              Esta aplicação web foi desenvolvida no âmbito do <strong>Projeto de Extensão Universitária (CST em Análise e Desenvolvimento de Sistemas)</strong> em parceria técnica com o escritório de advocacia identificado no cabeçalho e rodapé.
+              Esta aplicação web foi desenvolvida no âmbito do <strong>Projeto de Extensão Universitária (CST em Análise e Desenvolvimento de Sistemas)</strong> com propósito estritamente comunitário e sem fins lucrativos, contando com o embasamento jurídico do escritório de advocacia parceiro e parceria institucional com a <strong>Associação Ser de Luz</strong> para utilização em ações sociais futuras.
             </p>
             <ul className="space-y-2">
               <li className="flex items-start gap-2">
@@ -106,7 +106,13 @@ export const LegalDisclaimer: React.FC<LegalDisclaimerProps> = ({ isOpen, onClos
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-blue-800 shrink-0 mt-1" aria-hidden="true" />
                 <span>
-                  <strong>Identificação Obrigatória (Art. 3º, § 1º):</strong> Responsável pela supervisão jurídica das informações: <strong>Valdi Dionísio de Medeiros Júnior — Valdi Júnio Sociedade Individual de advocacia (OAB-PB 18.684)</strong> (Atuação: Direito Trabalhista, Previdenciário e Empresarial).
+                  <strong>Identificação Obrigatória (Art. 3º, § 1º):</strong> Responsável pela supervisão e embasamento jurídico das informações legislativas: <strong>Valdi Dionísio de Medeiros Júnior — Valdi Júnio Sociedade Individual de advocacia (OAB-PB 18.684 | CNPJ: 49.441.839/0001-54)</strong> (Atuação: Direito Trabalhista, Previdenciário e Empresarial).
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-blue-800 shrink-0 mt-1" aria-hidden="true" />
+                <span>
+                  <strong>Finalidade Comunitária e Sem Fins Lucrativos:</strong> Parceria institucional com a <strong>Associação Ser de Luz (CNPJ: 50.064.447/0001-00 — Atividades de associações de defesa de direitos sociais, Patos/PB)</strong>, ferramenta confeccionada para apoiar ações sociais futuras de educação cidadã, sem finalidade lucrativa para entidades privadas.
                 </span>
               </li>
             </ul>

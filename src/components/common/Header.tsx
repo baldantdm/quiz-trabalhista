@@ -36,9 +36,14 @@ export const Header: React.FC<HeaderProps> = ({
               <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white">
                 Quiz Educativo de Direitos Trabalhistas (CLT)
               </h1>
-              <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                Parceria Educativa: <strong>Valdi Dionísio de Medeiros Júnior — Valdi Júnio Sociedade Individual de advocacia (OAB-PB 18.684)</strong> (Áreas de Atuação: Trabalhista, Previdenciário e Empresarial)
-              </p>
+              <div className="text-xs sm:text-sm text-slate-300 mt-1.5 space-y-0.5">
+                <p>
+                  <strong className="text-slate-100">Valdi Júnio Sociedade Individual de advocacia</strong> · OAB-PB 18.684 · CNPJ: 49.441.839/0001-54
+                </p>
+                <p>
+                  <strong className="text-slate-100">Associação Ser de Luz</strong> · CNPJ: 50.064.447/0001-00
+                </p>
+              </div>
             </div>
           </div>
 

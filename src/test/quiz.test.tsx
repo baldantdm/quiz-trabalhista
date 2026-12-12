@@ -102,11 +102,14 @@ describe('Quiz Educativo de Direitos Trabalhistas (CLT) — Base Estática e Reg
     expect(screen.getAllByText(/Provimento nº 205\/2021/i).length).toBeGreaterThanOrEqual(1);
     expect(
       screen.getAllByText(/Valdi Dionísio de Medeiros Júnior/i).length
-    ).toBeGreaterThanOrEqual(2);
+    ).toBeGreaterThanOrEqual(1);
     expect(
       screen.getAllByText(/Valdi Júnio Sociedade Individual de advocacia/i).length
     ).toBeGreaterThanOrEqual(2);
     expect(screen.getAllByText(/OAB-PB 18\.684/i).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText(/49\.441\.839\/0001-54/i).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText(/Associação Ser de Luz/i).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText(/50\.064\.447\/0001-00/i).length).toBeGreaterThanOrEqual(2);
 
     // Verifica a primeira questão (#1)
     expect(

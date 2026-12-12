@@ -21,9 +21,16 @@ export const Footer: React.FC = () => {
               <Info className="w-5 h-5 text-blue-400" aria-hidden="true" />
               <h2>Identificação Institucional e Privacidade (LGPD)</h2>
             </div>
-            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Responsável Técnico pelo Conteúdo Jurídico: <strong>Valdi Dionísio de Medeiros Júnior — Valdi Júnio Sociedade Individual de advocacia (Inscrição OAB-PB 18.684)</strong> (Direito Trabalhista, Previdenciário e Empresarial). Este aplicativo armazena apenas o progresso anônimo no próprio navegador (LocalStorage), sem coletar dados pessoais (Lei nº 13.709/2018 — LGPD).
-            </p>
+            <div className="text-xs sm:text-sm text-slate-300 leading-relaxed space-y-1.5">
+              <p>
+                <strong className="text-white">Valdi Júnio Sociedade Individual de advocacia</strong> · OAB-PB 18.684 · CNPJ: 49.441.839/0001-54
+                <br />
+                <strong className="text-white">Associação Ser de Luz</strong> · CNPJ: 50.064.447/0001-00
+              </p>
+              <p className="text-slate-400">
+                Este aplicativo armazena apenas o progresso anônimo no próprio navegador (LocalStorage), sem coletar dados pessoais (Lei nº 13.709/2018 — LGPD).
+              </p>
+            </div>
           </div>
         </div>
 

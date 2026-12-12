@@ -1,6 +1,6 @@
 # Quiz Educativo de Direitos Trabalhistas (CLT)
 
-Aplicação Web Interativa (*Single Page Application* em React + TypeScript + Vite + TailwindCSS) desenvolvida como **Projeto de Extensão I — Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas** (Programa de Contexto à Comunidade), em parceria com o escritório **Valdi Júnio Sociedade Individual de advocacia** (Advogado Titular: **Valdi Dionísio de Medeiros Júnior** — **OAB-PB 18.684**), atuante nas áreas Trabalhista, Previdenciária e Empresarial.
+Aplicação Web Interativa (*Single Page Application* em React + TypeScript + Vite + TailwindCSS) desenvolvida como **Projeto de Extensão I — Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas** (Programa de Contexto à Comunidade), sem fins lucrativos e voltada à comunidade. Conta com o embasamento jurídico e revisão legislativa do escritório **Valdi Júnio Sociedade Individual de advocacia** (Advogado Titular: **Valdi Dionísio de Medeiros Júnior** — **OAB-PB 18.684** | **CNPJ: 49.441.839/0001-54**), atuante nas áreas Trabalhista, Previdenciária e Empresarial, e parceria comunitária com a **Associação Ser de Luz** (**CNPJ: 50.064.447/0001-00** — Associação de Defesa de Direitos Sociais, Patos/PB), sendo confeccionada para utilização em ações sociais futuras.
 
 ## Objetivos e Conformidade
 - **ODS da ONU:** ODS 8 (Meta 8.8 — Proteger os direitos trabalhistas) e ODS 16 (Meta 16.10 — Acesso público à informação).
